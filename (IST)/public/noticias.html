@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Notícias - Portal IST</title>
+  <link rel="stylesheet" href="noticias.css">
+</head>
+<body>
+
+<!-- Botão X para voltar à página inicial -->
+<button class="btn-close" onclick="window.location.href='index.html';">×</button>
+
+<header>
+  <h1>Notícias</h1>
+  <p>Fique atualizado sobre prevenção e saúde sexual</p>
+</header>
+
+<nav>
+  <a href="index.html">Início</a>
+  <a href="prevencao.html">Prevenção</a>
+  <a href="noticias.html" class="ativo">Notícias</a>
+  <a href="sobre.html">Sobre</a>
+  <a href="ajuda.html">Ajuda</a>
+</nav>
+
+<div class="container">
+  <div style="margin-bottom: 30px; text-align: center;">
+    <h3 style="color: #0a2540; margin-bottom: 15px;">Filtrar por Categoria</h3>
+    <button onclick="filtrarPorCategoria('todas')" style="padding: 10px 15px; margin: 5px; background: #1e3a8a; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold;">Todas</button>
+    <button onclick="filtrarPorCategoria('Saúde Pública')" style="padding: 10px 15px; margin: 5px; background: #1e3a8a; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold;">Saúde Pública</button>
+    <button onclick="filtrarPorCategoria('Campanhas')" style="padding: 10px 15px; margin: 5px; background: #1e3a8a; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold;">Campanhas</button>
+    <button onclick="filtrarPorCategoria('Vacinação')" style="padding: 10px 15px; margin: 5px; background: #1e3a8a; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold;">Vacinação</button>
+    <button onclick="filtrarPorCategoria('Testagem')" style="padding: 10px 15px; margin: 5px; background: #1e3a8a; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold;">Testagem</button>
+    <button onclick="filtrarPorCategoria('Educação')" style="padding: 10px 15px; margin: 5px; background: #1e3a8a; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold;">Educação</button>
+  </div>
+
+  <div id="noticias-container">
+    <!-- Notícias serão renderizadas aqui pelo JavaScript -->
+  </div>
+</div>
+
+<footer>
+  <p>© 2026 Portal IST | Informar para prevenir</p>
+</footer>
+
+<script src="noticias.js"></script>
+
+</body>
+</html>

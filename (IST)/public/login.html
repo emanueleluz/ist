@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - Portal IST</title>
+  <link rel="stylesheet" href="longi.css">
+</head>
+<body>
+
+<div class="login-container">
+  <h1>Portal IST</h1>
+  <p>Acesse sua conta</p>
+
+  <div id="errorMessage" class="error-message"></div>
+  <div id="successMessage" class="success-message"></div>
+
+  <form onsubmit="login(event)">
+    <div class="form-group">
+      <label for="email">Email:</label>
+      <input 
+        id="email" 
+        type="email" 
+        placeholder="seu@email.com" 
+        required
+        autocomplete="email"
+      >
+    </div>
+
+    <div class="form-group">
+      <label for="password">Senha:</label>
+      <input 
+        id="password" 
+        type="password" 
+        placeholder="Sua senha" 
+        required
+        autocomplete="current-password"
+      >
+    </div>
+
+    <button type="submit" class="btn-login" id="btnLogin">Entrar</button>
+
+    <div class="loading" id="loading">
+      <div class="spinner"></div>
+      <p>Autenticando...</p>
+    </div>
+  </form>
+
+  <div class="login-links">
+    <p>
+      <a href="cadastro.html">Criar conta</a> | 
+      <a href="index.html">Voltar</a>
+    </p>
+  </div>
+</div>
+
+<script src="longi.js"></script>
+
+</body>
+</html>
